@@ -1,0 +1,56 @@
+@config "../tailwind.config.ts";
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+:root {
+  --bg: #fafaf9;
+  --bg-raised: #ffffff;
+  --bg-sunk: #f4f4f0;
+  --ink: #1a1a1a;
+  --ink-2: #333333;
+  --ink-3: #6b6b6b;
+  --ink-4: #9a9a9a;
+  --line: #e8e8e4;
+  --line-soft: #f0f0ec;
+  --accent: #2d5a43;
+  --accent-ink: #ffffff;
+  --accent-soft: #e5ede8;
+  --accent-line: #c7d5cd;
+  --platform-github: #24292f;
+  --platform-x: #0f1419;
+  --font-sans: -apple-system, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --background: var(--bg);
+  --foreground: var(--ink);
+  --card: var(--bg-raised);
+  --card-foreground: var(--ink);
+  --popover: var(--bg-raised);
+  --popover-foreground: var(--ink);
+  --primary: var(--accent);
+  --primary-foreground: var(--accent-ink);
+  --secondary: var(--bg-sunk);
+  --secondary-foreground: var(--ink-2);
+  --muted: var(--bg-sunk);
+  --muted-foreground: var(--ink-3);
+  --accent-foreground: var(--accent-ink);
+  --destructive: rgb(220 38 38);
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--accent-line);
+}
+
+@layer base {
+  * {
+    @apply border-line outline-ring/50;
+  }
+
+  html {
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--ink-2);
+    font-family: var(--font-sans);
+  }
+}

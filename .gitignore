@@ -1,0 +1,28 @@
+# Node / Next.js
+node_modules/
+.pnpm-store/
+.next/
+out/
+.vercel/
+*.log
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Local data
+data/调研存档/
+data/收藏/
+data/translation_cache.json
+data/*.json
+
+# Logs
+logs/*.log
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+.claude/settings.local.json
+.dispatch-snapshots/
